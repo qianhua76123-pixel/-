@@ -8,13 +8,18 @@ if (!supabaseUrl || !supabaseAnonKey) {
   console.warn('Supabase 环境变量未配置，部分功能将不可用');
 }
 
-export const supabase = createClient(supabaseUrl, supabaseAnonKey, {
-  auth: {
-    autoRefreshToken: true,
-    persistSession: true,
-    detectSessionInUrl: true,
+// 使用占位 URL 避免 createClient 在构建时报错（实际请求会失败并被 catch）
+export const supabase = createClient(
+  supabaseUrl || 'https://placeholder.supabase.co',
+  supabaseAnonKey || 'placeholder-key',
+  {
+    auth: {
+      autoRefreshToken: true,
+      persistSession: true,
+      detectSessionInUrl: true,
+    },
   },
-});
+);
 
 /**
  * 匿名登录 - 用户首次访问时自动创建账号

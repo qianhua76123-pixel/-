@@ -11,6 +11,7 @@ import MedievalFrame from '@/components/ui/MedievalFrame';
 import GameCanvas from '@/components/game/GameCanvas';
 import CatEscapeAnimation from '@/components/game/CatEscapeAnimation';
 import GameVideo from '@/components/game/GameVideo';
+import DistractionLayer from '@/components/game/DistractionLayer';
 import { LevelManager } from '@/game-engine/LevelManager';
 import { DifferenceDetector } from '@/game-engine/DifferenceDetector';
 import { ScoreCalculator } from '@/game-engine/ScoreCalculator';
@@ -64,6 +65,8 @@ export default function GamePage() {
   const [showDifferenceMarkers, setShowDifferenceMarkers] = useState(false);
   const [showRewardVideo, setShowRewardVideo] = useState(false);
   const [rewardVideoError, setRewardVideoError] = useState(false);
+  const [hintHighlights, setHintHighlights] = useState<string[]>([]); // 已揭示的差异ID
+  const [hintLevel, setHintLevel] = useState(0); // 渐进提示等级: 0=无, 1=文字, 2=区域高亮
   const rewardAdStartRef = useRef<number | null>(null);
 
   // 初始化游戏
@@ -101,7 +104,10 @@ export default function GamePage() {
     resetTimer(LevelManager.getTimePerScene(level));
     setSceneStartTime(Date.now());
     setCombo(0);
-    
+    setHintHighlights([]);
+    setHintLevel(0);
+    setShowDifferenceMarkers(false);
+
     trackSceneStart(level, scene.scene_id);
     
     setTimeout(() => {
@@ -262,12 +268,30 @@ export default function GamePage() {
     AudioController.playSFX('judge_correct');
   }, [setPhase, updateScore]);
 
-  // 显示提示
+  // 显示提示 - 渐进式：第一次文字提示，第二次区域高亮
   const handleShowHint = useCallback(() => {
-    setShowDifferenceMarkers(true);
     setShowHint(true);
     AudioController.playSFX('hint');
   }, []);
+
+  // 提示奖励回调 - 观看广告后触发
+  const applyHintReward = useCallback(() => {
+    if (!currentDifferences) return;
+    const unfound = currentDifferences.filter(d => !foundDifferences.includes(d.id));
+    if (unfound.length === 0) return;
+
+    const nextHint = hintLevel + 1;
+    setHintLevel(nextHint);
+
+    if (nextHint >= 2) {
+      // 第二次+: 高亮差异区域
+      const ids = unfound.map(d => d.id);
+      setHintHighlights(prev => Array.from(new Set([...prev, ...ids])));
+      setShowDifferenceMarkers(true);
+    }
+    // 第一次: 只显示文字提示（已在弹窗中显示）
+    setShowDifferenceMarkers(true);
+  }, [currentDifferences, foundDifferences, hintLevel]);
 
   if (!currentLevel || !currentScene) {
     return (
@@ -474,6 +498,40 @@ export default function GamePage() {
                     </motion.div>
                   )}
 
+                  {/* 差异区域高亮提示 */}
+                  {phase === 'finding_differences' && hintHighlights.length > 0 && currentDifferences && (
+                    <>
+                      {currentDifferences
+                        .filter(d => hintHighlights.includes(d.id) && !foundDifferences.includes(d.id))
+                        .map(diff => {
+                          const cx = (diff.region.center_x ?? diff.region.x ?? 0.5) * 100;
+                          const cy = (diff.region.center_y ?? diff.region.y ?? 0.5) * 100;
+                          const r = (diff.region.radius ?? 0.05) * 100;
+                          return (
+                            <motion.div
+                              key={`hint-${diff.id}`}
+                              initial={{ scale: 0, opacity: 0 }}
+                              animate={{ scale: [1, 1.15, 1], opacity: [0.6, 0.9, 0.6] }}
+                              transition={{ duration: 1.5, repeat: Infinity }}
+                              className="absolute rounded-full border-2 border-gold-leaf/80 pointer-events-none"
+                              style={{
+                                left: `${cx - r}%`,
+                                top: `${cy - r}%`,
+                                width: `${r * 2}%`,
+                                height: `${r * 2}%`,
+                                boxShadow: '0 0 12px rgba(255,213,79,0.5)',
+                              }}
+                            />
+                          );
+                        })}
+                    </>
+                  )}
+
+                  {/* 第二关干扰效果层 */}
+                  <DistractionLayer
+                    enabled={currentLevel === 2 && phase === 'finding_differences'}
+                  />
+
                   {/* 连击显示 */}
                   {combo > 1 && phase === 'finding_differences' && (
                     <motion.div
@@ -640,7 +698,7 @@ export default function GamePage() {
                     const start = rewardAdStartRef.current;
                     trackAdViewed('hint', start ? Date.now() - start : 0);
                     rewardAdStartRef.current = null;
-                    setShowDifferenceMarkers(true);
+                    applyHintReward();
                     setShowRewardVideo(false);
                     setShowHint(true);
                   }}

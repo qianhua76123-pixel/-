@@ -57,8 +57,8 @@ export default function MuseumHall() {
               initial={{ opacity: 0, x: 20 }}
               animate={{ opacity: 1, x: 0 }}
             >
-              <NavButton icon="📖" label="图鉴" href="#" />
-              <NavButton icon="🏆" label="排行" href="#" />
+              <NavButton icon="📖" label="图鉴" href="/collection" />
+              <NavButton icon="🏆" label="排行" href="/leaderboard" />
               <NavButton icon="⚙️" label="设置" href="#" />
             </motion.nav>
           </div>
