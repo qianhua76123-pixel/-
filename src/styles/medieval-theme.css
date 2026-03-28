@@ -1,0 +1,265 @@
+/* medieval-theme.css - 中世纪猫画博物馆主题样式 */
+
+:root {
+  /* ========== 色彩系统 ========== */
+
+  /* 主色 - 羊皮纸/手抄本色调 */
+  --color-parchment:       #F5E6C8;   /* 羊皮纸底色 */
+  --color-parchment-dark:  #E8D5A8;   /* 深羊皮纸 */
+  --color-ink-brown:       #3E2723;   /* 墨水棕（主文字色） */
+  --color-ink-light:       #5D4037;   /* 浅墨色（次要文字） */
+  --color-vermilion:       #C62828;   /* 朱砂红（强调/错误） */
+  --color-gold-leaf:       #FFD54F;   /* 金箔色（成功/高亮） */
+  --color-indigo:          #1A237E;   /* 靛蓝（装饰/链接） */
+  --color-forest:          #1B5E20;   /* 深绿（正确反馈） */
+
+  /* 功能色 */
+  --color-success:         #2E7D32;
+  --color-error:           #C62828;
+  --color-warning:         #F9A825;
+  --color-info:            #1565C0;
+
+  /* 背景层级 */
+  --bg-primary:            #F5E6C8;   /* 主背景 */
+  --bg-secondary:          #EDE0C8;   /* 次级背景 */
+  --bg-overlay:            rgba(62, 39, 35, 0.7); /* 遮罩层 */
+  --bg-canvas:             #FDF8EF;   /* 游戏画布底色 */
+
+  /* ========== 字体系统 ========== */
+  --font-display:          'MedievalSharp', 'Noto Serif SC', serif;  /* 标题/装饰文字 */
+  --font-body:             'Noto Serif SC', 'Source Han Serif CN', serif;  /* 正文 */
+  --font-ui:               'Inter', 'PingFang SC', sans-serif;  /* UI 元素/按钮 */
+
+  --text-xs:               0.75rem;   /* 12px - 辅助说明 */
+  --text-sm:               0.875rem;  /* 14px - 小字 */
+  --text-base:             1rem;      /* 16px - 正文 */
+  --text-lg:               1.25rem;   /* 20px - 小标题 */
+  --text-xl:               1.5rem;    /* 24px - 标题 */
+  --text-2xl:              2rem;      /* 32px - 大标题 */
+  --text-3xl:              3rem;      /* 48px - 关卡数字 */
+
+  /* ========== 间距系统 ========== */
+  --space-1:               0.25rem;   /* 4px */
+  --space-2:               0.5rem;    /* 8px */
+  --space-3:               0.75rem;   /* 12px */
+  --space-4:               1rem;      /* 16px */
+  --space-6:               1.5rem;    /* 24px */
+  --space-8:               2rem;      /* 32px */
+  --space-12:              3rem;      /* 48px */
+
+  /* ========== 圆角 ========== */
+  --radius-sm:             4px;
+  --radius-md:             8px;
+  --radius-lg:             16px;
+  --radius-frame:          2px;       /* 画框几乎直角 */
+
+  /* ========== 阴影 ========== */
+  --shadow-card:           0 2px 8px rgba(62, 39, 35, 0.15);
+  --shadow-painting:       0 4px 16px rgba(62, 39, 35, 0.25), inset 0 0 30px rgba(62, 39, 35, 0.1);
+  --shadow-gold:           0 0 20px rgba(255, 213, 79, 0.4);
+
+  /* ========== 动画 ========== */
+  --ease-bounce:           cubic-bezier(0.34, 1.56, 0.64, 1);
+  --ease-smooth:           cubic-bezier(0.4, 0, 0.2, 1);
+  --duration-fast:         150ms;
+  --duration-normal:       300ms;
+  --duration-slow:         600ms;
+  --duration-dramatic:     1200ms;    /* 猫逃跑等戏剧性动画 */
+
+  /* ========== 游戏专用 ========== */
+  --painting-max-width:    min(90vw, 500px);
+  --painting-aspect-ratio: 3 / 4;
+  --frame-border-width:    12px;
+  --frame-color-gold:      linear-gradient(135deg, #D4A843, #FFD54F, #D4A843);
+  --frame-color-wood:      linear-gradient(135deg, #5D4037, #795548, #5D4037);
+}
+
+/* 全局样式重置和基础样式 */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg-primary);
+  color: var(--color-ink-brown);
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 防止移动端双击缩放 */
+* {
+  touch-action: manipulation;
+}
+
+/* 禁止长按选中 */
+canvas,
+img {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+/* 中世纪风格滚动条 */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-parchment-dark);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-ink-brown);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-ink-light);
+}
+
+/* 画框基础样式 */
+.medieval-frame {
+  border: var(--frame-border-width) solid var(--color-gold-leaf);
+  box-shadow: var(--shadow-painting);
+  position: relative;
+  background: var(--bg-canvas);
+}
+
+.medieval-frame::before {
+  content: '';
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  border: 2px solid var(--color-ink-brown);
+  pointer-events: none;
+}
+
+/* 动画类 */
+@keyframes catEscape {
+  0% {
+    transform: scale(0.8) translateY(0);
+    opacity: 0;
+  }
+  50% {
+    transform: scale(1.1) translateY(-20px);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1) translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes shake {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-5px);
+  }
+  75% {
+    transform: translateX(5px);
+  }
+}
+
+@keyframes glowPulse {
+  0%, 100% {
+    box-shadow: 0 0 5px rgba(255,213,79,0.2);
+  }
+  50% {
+    box-shadow: 0 0 20px rgba(255,213,79,0.6);
+  }
+}
+
+@keyframes parchmentUnfold {
+  0% {
+    transform: scaleY(0);
+    opacity: 0;
+  }
+  100% {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+
+.animate-cat-escape {
+  animation: catEscape var(--duration-dramatic) var(--ease-bounce);
+}
+
+.animate-shake {
+  animation: shake 0.5s ease-in-out;
+}
+
+.animate-glow-pulse {
+  animation: glowPulse 2s ease-in-out infinite;
+}
+
+.animate-parchment-in {
+  animation: parchmentUnfold 0.6s ease-out;
+}
+
+/* --------------------------------------------------------------------------
+   全局工具类（原 root layout 的 styled-jsx，须放在 CSS 中：RSC 不能用 styled-jsx）
+   -------------------------------------------------------------------------- */
+
+/* 防止移动端点击高亮 */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -1000px 0;
+  }
+  100% {
+    background-position: 1000px 0;
+  }
+}
+
+.loading-shimmer {
+  animation: shimmer 2s infinite linear;
+  background: linear-gradient(
+    to right,
+    #F5E6C8 0%,
+    #EDE0C8 50%,
+    #F5E6C8 100%
+  );
+  background-size: 1000px 100%;
+}
+
+@keyframes pulse-soft {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+.pulse-soft {
+  animation: pulse-soft 2s ease-in-out infinite;
+}
+
+/* 隐藏滚动条但保持滚动功能 */
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}

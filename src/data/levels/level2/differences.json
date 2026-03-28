@@ -1,0 +1,765 @@
+[
+  {
+    "forgery_id": 1001,
+    "painting_id": 1,
+    "image_dimensions": { "width": 1024, "height": 1365 },
+    "differences": [
+      {
+        "id": "diff_1001_001",
+        "type": "detail_change",
+        "difficulty": 8,
+        "description": "凯尔特结纹的一处交叉方向相反",
+        "region": {
+          "shape": "circle",
+          "center_x": 0.28,
+          "center_y": 0.52,
+          "radius": 0.025
+        },
+        "hint_text": "注意背景花纹的细节...",
+        "visual_description": "真品中结纹从左下向右上交叉，赝品中方向相反"
+      }
+    ]
+  },
+  {
+    "forgery_id": 1002,
+    "painting_id": 1,
+    "image_dimensions": { "width": 1024, "height": 1365 },
+    "differences": [
+      {
+        "id": "diff_1002_001",
+        "type": "color_change",
+        "difficulty": 9,
+        "description": "猫眼高光位置偏移 2 像素",
+        "region": {
+          "shape": "circle",
+          "center_x": 0.39,
+          "center_y": 0.21,
+          "radius": 0.015
+        },
+        "hint_text": "眼睛的反光对吗？",
+        "visual_description": "真品中猫眼高光在左上角，赝品中移到了正上方"
+      }
+    ]
+  },
+  {
+    "forgery_id": 1003,
+    "painting_id": 1,
+    "image_dimensions": { "width": 1024, "height": 1365 },
+    "differences": [
+      {
+        "id": "diff_1003_001",
+        "type": "missing_element",
+        "difficulty": 7,
+        "description": "边框装饰的一个小圆点缺失",
+        "region": {
+          "shape": "circle",
+          "center_x": 0.15,
+          "center_y": 0.08,
+          "radius": 0.02
+        },
+        "hint_text": "边框的装饰完整吗？",
+        "visual_description": "真品中边框有一排连续的小圆点，赝品中缺失一个"
+      }
+    ]
+  },
+  {
+    "forgery_id": 2001,
+    "painting_id": 2,
+    "image_dimensions": { "width": 1024, "height": 1365 },
+    "differences": [
+      {
+        "id": "diff_2001_001",
+        "type": "position_shift",
+        "difficulty": 8,
+        "description": "老鼠尾巴弯曲角度略有不同",
+        "region": {
+          "shape": "circle",
+          "center_x": 0.62,
+          "center_y": 0.68,
+          "radius": 0.03
+        },
+        "hint_text": "老鼠的尾巴对吗？",
+        "visual_description": "真品中老鼠尾巴呈 S 形弯曲，赝品中弯曲幅度更小"
+      }
+    ]
+  },
+  {
+    "forgery_id": 2002,
+    "painting_id": 2,
+    "image_dimensions": { "width": 1024, "height": 1365 },
+    "differences": [
+      {
+        "id": "diff_2002_001",
+        "type": "texture_change",
+        "difficulty": 9,
+        "description": "猫毛的笔触方向有细微差异",
+        "region": {
+          "shape": "rect",
+          "x": 0.35,
+          "y": 0.35,
+          "width": 0.15,
+          "height": 0.2
+        },
+        "hint_text": "毛发的质感对吗？",
+        "visual_description": "真品中猫毛笔触从左上到右下，赝品中方向略偏"
+      }
+    ]
+  },
+  {
+    "forgery_id": 2003,
+    "painting_id": 2,
+    "image_dimensions": { "width": 1024, "height": 1365 },
+    "differences": [
+      {
+        "id": "diff_2003_001",
+        "type": "size_change",
+        "difficulty": 7,
+        "description": "老鼠的耳朵略小",
+        "region": {
+          "shape": "circle",
+          "center_x": 0.58,
+          "center_y": 0.72,
+          "radius": 0.02
+        },
+        "hint_text": "老鼠的头部比例对吗？",
+        "visual_description": "真品中老鼠耳朵较大，赝品中缩小了约 15%"
+      }
+    ]
+  },
+  {
+    "forgery_id": 3001,
+    "painting_id": 3,
+    "image_dimensions": { "width": 1024, "height": 1365 },
+    "differences": [
+      {
+        "id": "diff_3001_001",
+        "type": "detail_change",
+        "difficulty": 8,
+        "description": "乐器琴弦数量少了一根",
+        "region": {
+          "shape": "rect",
+          "x": 0.45,
+          "y": 0.40,
+          "width": 0.12,
+          "height": 0.18
+        },
+        "hint_text": "乐器的细节对吗？",
+        "visual_description": "真品中乐器有 5 根琴弦，赝品中只有 4 根"
+      }
+    ]
+  },
+  {
+    "forgery_id": 3002,
+    "painting_id": 3,
+    "image_dimensions": { "width": 1024, "height": 1365 },
+    "differences": [
+      {
+        "id": "diff_3002_001",
+        "type": "color_change",
+        "difficulty": 9,
+        "description": "猫爪肉垫颜色从粉色变为浅棕",
+        "region": {
+          "shape": "circle",
+          "center_x": 0.48,
+          "center_y": 0.62,
+          "radius": 0.015
+        },
+        "hint_text": "猫爪的颜色对吗？",
+        "visual_description": "真品中猫爪肉垫为粉色，赝品中为浅棕色"
+      }
+    ]
+  },
+  {
+    "forgery_id": 3003,
+    "painting_id": 3,
+    "image_dimensions": { "width": 1024, "height": 1365 },
+    "differences": [
+      {
+        "id": "diff_3003_001",
+        "type": "added_element",
+        "difficulty": 7,
+        "description": "乐谱上多了一个音符",
+        "region": {
+          "shape": "circle",
+          "center_x": 0.55,
+          "center_y": 0.35,
+          "radius": 0.025
+        },
+        "hint_text": "乐谱完整吗？",
+        "visual_description": "真品中乐谱有 8 个音符，赝品中有 9 个"
+      }
+    ]
+  },
+  {
+    "forgery_id": 4001,
+    "painting_id": 4,
+    "image_dimensions": { "width": 1024, "height": 1365 },
+    "differences": [
+      {
+        "id": "diff_4001_001",
+        "type": "position_shift",
+        "difficulty": 8,
+        "description": "恶魔角的位置略微外移",
+        "region": {
+          "shape": "circle",
+          "center_x": 0.42,
+          "center_y": 0.15,
+          "radius": 0.025
+        },
+        "hint_text": "头部的角对吗？",
+        "visual_description": "真品中恶魔角垂直向上，赝品中向外倾斜约 10 度"
+      }
+    ]
+  },
+  {
+    "forgery_id": 4002,
+    "painting_id": 4,
+    "image_dimensions": { "width": 1024, "height": 1365 },
+    "differences": [
+      {
+        "id": "diff_4002_001",
+        "type": "detail_change",
+        "difficulty": 9,
+        "description": "翅膀羽毛的层次少了一层",
+        "region": {
+          "shape": "rect",
+          "x": 0.58,
+          "y": 0.35,
+          "width": 0.15,
+          "height": 0.25
+        },
+        "hint_text": "翅膀的细节对吗？",
+        "visual_description": "真品中翅膀羽毛有 3 层，赝品中只有 2 层"
+      }
+    ]
+  },
+  {
+    "forgery_id": 4003,
+    "painting_id": 4,
+    "image_dimensions": { "width": 1024, "height": 1365 },
+    "differences": [
+      {
+        "id": "diff_4003_001",
+        "type": "color_change",
+        "difficulty": 10,
+        "description": "眼睛瞳孔形状从竖瞳变为圆瞳",
+        "region": {
+          "shape": "circle",
+          "center_x": 0.40,
+          "center_y": 0.22,
+          "radius": 0.012
+        },
+        "hint_text": "眼睛的形状对吗？",
+        "visual_description": "真品中猫眼为竖瞳，赝品中为圆形瞳孔"
+      }
+    ]
+  },
+  {
+    "forgery_id": 5001,
+    "painting_id": 5,
+    "image_dimensions": { "width": 1024, "height": 1365 },
+    "differences": [
+      {
+        "id": "diff_5001_001",
+        "type": "position_shift",
+        "difficulty": 8,
+        "description": "站立的重心略微偏移",
+        "region": {
+          "shape": "circle",
+          "center_x": 0.50,
+          "center_y": 0.65,
+          "radius": 0.03
+        },
+        "hint_text": "站姿自然吗？",
+        "visual_description": "真品中猫的重心在中间，赝品中略微向左偏移"
+      }
+    ]
+  },
+  {
+    "forgery_id": 5002,
+    "painting_id": 5,
+    "image_dimensions": { "width": 1024, "height": 1365 },
+    "differences": [
+      {
+        "id": "diff_5002_001",
+        "type": "missing_element",
+        "difficulty": 9,
+        "description": "衣服褶皱少了一处",
+        "region": {
+          "shape": "circle",
+          "center_x": 0.48,
+          "center_y": 0.45,
+          "radius": 0.025
+        },
+        "hint_text": "衣服的细节对吗？",
+        "visual_description": "真品中衣服有 3 处褶皱，赝品中只有 2 处"
+      }
+    ]
+  },
+  {
+    "forgery_id": 5003,
+    "painting_id": 5,
+    "image_dimensions": { "width": 1024, "height": 1365 },
+    "differences": [
+      {
+        "id": "diff_5003_001",
+        "type": "detail_change",
+        "difficulty": 7,
+        "description": "爪子手指数量多了一个",
+        "region": {
+          "shape": "circle",
+          "center_x": 0.45,
+          "center_y": 0.55,
+          "radius": 0.02
+        },
+        "hint_text": "爪子正常吗？",
+        "visual_description": "真品中猫爪有 4 指，赝品中有 5 指"
+      }
+    ]
+  },
+  {
+    "forgery_id": 6001,
+    "painting_id": 6,
+    "image_dimensions": { "width": 1024, "height": 1365 },
+    "differences": [
+      {
+        "id": "diff_6001_001",
+        "type": "color_change",
+        "difficulty": 8,
+        "description": "贵族项圈宝石颜色从红变蓝",
+        "region": {
+          "shape": "circle",
+          "center_x": 0.52,
+          "center_y": 0.32,
+          "radius": 0.02
+        },
+        "hint_text": "项圈的宝石对吗？",
+        "visual_description": "真品中项圈宝石为红色，赝品中为蓝色"
+      }
+    ]
+  },
+  {
+    "forgery_id": 6002,
+    "painting_id": 6,
+    "image_dimensions": { "width": 1024, "height": 1365 },
+    "differences": [
+      {
+        "id": "diff_6002_001",
+        "type": "detail_change",
+        "difficulty": 9,
+        "description": "贵族斗篷纹章图案简化",
+        "region": {
+          "shape": "rect",
+          "x": 0.42,
+          "y": 0.48,
+          "width": 0.16,
+          "height": 0.16
+        },
+        "hint_text": "斗篷上的纹章对吗？",
+        "visual_description": "真品中纹章有复杂图案，赝品中简化为简单几何形"
+      }
+    ]
+  },
+  {
+    "forgery_id": 6003,
+    "painting_id": 6,
+    "image_dimensions": { "width": 1024, "height": 1365 },
+    "differences": [
+      {
+        "id": "diff_6003_001",
+        "type": "position_shift",
+        "difficulty": 10,
+        "description": "皇冠位置略微右偏",
+        "region": {
+          "shape": "circle",
+          "center_x": 0.50,
+          "center_y": 0.12,
+          "radius": 0.02
+        },
+        "hint_text": "皇冠的位置对吗？",
+        "visual_description": "真品中皇冠居中，赝品中向右偏移约 5%"
+      }
+    ]
+  },
+  {
+    "forgery_id": 7001,
+    "painting_id": 7,
+    "image_dimensions": { "width": 1024, "height": 1365 },
+    "differences": [
+      {
+        "id": "diff_7001_001",
+        "type": "missing_element",
+        "difficulty": 8,
+        "description": "猎物羽毛少了一根",
+        "region": {
+          "shape": "circle",
+          "center_x": 0.58,
+          "center_y": 0.62,
+          "radius": 0.025
+        },
+        "hint_text": "猎物完整吗？",
+        "visual_description": "真品中猎物有 8 根羽毛，赝品中只有 7 根"
+      }
+    ]
+  },
+  {
+    "forgery_id": 7002,
+    "painting_id": 7,
+    "image_dimensions": { "width": 1024, "height": 1365 },
+    "differences": [
+      {
+        "id": "diff_7002_001",
+        "type": "color_change",
+        "difficulty": 9,
+        "description": "猫爪指甲颜色从黑变棕",
+        "region": {
+          "shape": "circle",
+          "center_x": 0.48,
+          "center_y": 0.58,
+          "radius": 0.015
+        },
+        "hint_text": "爪子的颜色对吗？",
+        "visual_description": "真品中猫指甲为黑色，赝品中为棕色"
+      }
+    ]
+  },
+  {
+    "forgery_id": 7003,
+    "painting_id": 7,
+    "image_dimensions": { "width": 1024, "height": 1365 },
+    "differences": [
+      {
+        "id": "diff_7003_001",
+        "type": "position_shift",
+        "difficulty": 7,
+        "description": "尾巴弯曲角度略小",
+        "region": {
+          "shape": "circle",
+          "center_x": 0.55,
+          "center_y": 0.68,
+          "radius": 0.03
+        },
+        "hint_text": "尾巴的姿态对吗？",
+        "visual_description": "真品中猫尾弯曲 90 度，赝品中约 70 度"
+      }
+    ]
+  },
+  {
+    "forgery_id": 8001,
+    "painting_id": 8,
+    "image_dimensions": { "width": 1024, "height": 1365 },
+    "differences": [
+      {
+        "id": "diff_8001_001",
+        "type": "detail_change",
+        "difficulty": 8,
+        "description": "花朵花瓣数量少一片",
+        "region": {
+          "shape": "circle",
+          "center_x": 0.32,
+          "center_y": 0.42,
+          "radius": 0.025
+        },
+        "hint_text": "花朵完整吗？",
+        "visual_description": "真品中花朵有 5 片花瓣，赝品中只有 4 片"
+      }
+    ]
+  },
+  {
+    "forgery_id": 8002,
+    "painting_id": 8,
+    "image_dimensions": { "width": 1024, "height": 1365 },
+    "differences": [
+      {
+        "id": "diff_8002_001",
+        "type": "color_change",
+        "difficulty": 9,
+        "description": "叶子颜色从深绿变浅绿",
+        "region": {
+          "shape": "rect",
+          "x": 0.28,
+          "y": 0.48,
+          "width": 0.12,
+          "height": 0.15
+        },
+        "hint_text": "叶子的颜色对吗？",
+        "visual_description": "真品中叶子为深绿色，赝品中为浅绿色"
+      }
+    ]
+  },
+  {
+    "forgery_id": 8003,
+    "painting_id": 8,
+    "image_dimensions": { "width": 1024, "height": 1365 },
+    "differences": [
+      {
+        "id": "diff_8003_001",
+        "type": "added_element",
+        "difficulty": 7,
+        "description": "花茎上多一片小叶",
+        "region": {
+          "shape": "circle",
+          "center_x": 0.35,
+          "center_y": 0.55,
+          "radius": 0.015
+        },
+        "hint_text": "花茎正常吗？",
+        "visual_description": "真品中花茎有 2 片小叶，赝品中有 3 片"
+      }
+    ]
+  },
+  {
+    "forgery_id": 9001,
+    "painting_id": 9,
+    "image_dimensions": { "width": 1024, "height": 1365 },
+    "differences": [
+      {
+        "id": "diff_9001_001",
+        "type": "detail_change",
+        "difficulty": 8,
+        "description": "十字架横杠长度略短",
+        "region": {
+          "shape": "circle",
+          "center_x": 0.18,
+          "center_y": 0.15,
+          "radius": 0.025
+        },
+        "hint_text": "十字架的比例对吗？",
+        "visual_description": "真品中十字架横杠较长，赝品中略短"
+      }
+    ]
+  },
+  {
+    "forgery_id": 9002,
+    "painting_id": 9,
+    "image_dimensions": { "width": 1024, "height": 1365 },
+    "differences": [
+      {
+        "id": "diff_9002_001",
+        "type": "color_change",
+        "difficulty": 9,
+        "description": "彩色玻璃主色调从蓝变紫",
+        "region": {
+          "shape": "rect",
+          "x": 0.35,
+          "y": 0.25,
+          "width": 0.30,
+          "height": 0.40
+        },
+        "hint_text": "玻璃的颜色对吗？",
+        "visual_description": "真品中主色调为蓝色，赝品中偏紫色"
+      }
+    ]
+  },
+  {
+    "forgery_id": 9003,
+    "painting_id": 9,
+    "image_dimensions": { "width": 1024, "height": 1365 },
+    "differences": [
+      {
+        "id": "diff_9003_001",
+        "type": "position_shift",
+        "difficulty": 10,
+        "description": "光环位置略微上移",
+        "region": {
+          "shape": "circle",
+          "center_x": 0.45,
+          "center_y": 0.18,
+          "radius": 0.02
+        },
+        "hint_text": "光环的位置对吗？",
+        "visual_description": "真品中光环在头顶正中，赝品中上移约 3%"
+      }
+    ]
+  },
+  {
+    "forgery_id": 10001,
+    "painting_id": 10,
+    "image_dimensions": { "width": 1024, "height": 1365 },
+    "differences": [
+      {
+        "id": "diff_10001_001",
+        "type": "missing_element",
+        "difficulty": 8,
+        "description": "城垛缺口少一个",
+        "region": {
+          "shape": "circle",
+          "center_x": 0.22,
+          "center_y": 0.12,
+          "radius": 0.025
+        },
+        "hint_text": "城墙完整吗？",
+        "visual_description": "真品中城垛有 5 个缺口，赝品中只有 4 个"
+      }
+    ]
+  },
+  {
+    "forgery_id": 10002,
+    "painting_id": 10,
+    "image_dimensions": { "width": 1024, "height": 1365 },
+    "differences": [
+      {
+        "id": "diff_10002_001",
+        "type": "detail_change",
+        "difficulty": 9,
+        "description": "窗户拱形变为尖形",
+        "region": {
+          "shape": "circle",
+          "center_x": 0.65,
+          "center_y": 0.28,
+          "radius": 0.03
+        },
+        "hint_text": "窗户的形状对吗？",
+        "visual_description": "真品中窗户为圆拱形，赝品中为尖拱形"
+      }
+    ]
+  },
+  {
+    "forgery_id": 10003,
+    "painting_id": 10,
+    "image_dimensions": { "width": 1024, "height": 1365 },
+    "differences": [
+      {
+        "id": "diff_10003_001",
+        "type": "color_change",
+        "difficulty": 7,
+        "description": "旗帜颜色从红变橙",
+        "region": {
+          "shape": "circle",
+          "center_x": 0.72,
+          "center_y": 0.10,
+          "radius": 0.025
+        },
+        "hint_text": "旗帜的颜色对吗？",
+        "visual_description": "真品中旗帜为红色，赝品中为橙色"
+      }
+    ]
+  },
+  {
+    "forgery_id": 11001,
+    "painting_id": 11,
+    "image_dimensions": { "width": 1024, "height": 1365 },
+    "differences": [
+      {
+        "id": "diff_11001_001",
+        "type": "added_element",
+        "difficulty": 8,
+        "description": "摊位上多一个苹果",
+        "region": {
+          "shape": "circle",
+          "center_x": 0.38,
+          "center_y": 0.58,
+          "radius": 0.02
+        },
+        "hint_text": "摊位上的物品对吗？",
+        "visual_description": "真品中摊位有 3 个苹果，赝品中有 4 个"
+      }
+    ]
+  },
+  {
+    "forgery_id": 11002,
+    "painting_id": 11,
+    "image_dimensions": { "width": 1024, "height": 1365 },
+    "differences": [
+      {
+        "id": "diff_11002_001",
+        "type": "position_shift",
+        "difficulty": 9,
+        "description": "路人帽子倾斜角度不同",
+        "region": {
+          "shape": "circle",
+          "center_x": 0.68,
+          "center_y": 0.35,
+          "radius": 0.025
+        },
+        "hint_text": "路人的帽子对吗？",
+        "visual_description": "真品中帽子向左倾斜，赝品中向右倾斜"
+      }
+    ]
+  },
+  {
+    "forgery_id": 11003,
+    "painting_id": 11,
+    "image_dimensions": { "width": 1024, "height": 1365 },
+    "differences": [
+      {
+        "id": "diff_11003_001",
+        "type": "detail_change",
+        "difficulty": 10,
+        "description": "招牌文字笔画缺失",
+        "region": {
+          "shape": "circle",
+          "center_x": 0.25,
+          "center_y": 0.22,
+          "radius": 0.02
+        },
+        "hint_text": "招牌上的字完整吗？",
+        "visual_description": "真品中招牌文字完整，赝品中缺失一笔画"
+      }
+    ]
+  },
+  {
+    "forgery_id": 12001,
+    "painting_id": 12,
+    "image_dimensions": { "width": 1024, "height": 1365 },
+    "differences": [
+      {
+        "id": "diff_12001_001",
+        "type": "color_change",
+        "difficulty": 8,
+        "description": "树干颜色从棕变灰",
+        "region": {
+          "shape": "rect",
+          "x": 0.15,
+          "y": 0.30,
+          "width": 0.10,
+          "height": 0.35
+        },
+        "hint_text": "树的颜色对吗？",
+        "visual_description": "真品中树干为棕色，赝品中为灰色"
+      }
+    ]
+  },
+  {
+    "forgery_id": 12002,
+    "painting_id": 12,
+    "image_dimensions": { "width": 1024, "height": 1365 },
+    "differences": [
+      {
+        "id": "diff_12002_001",
+        "type": "missing_element",
+        "difficulty": 9,
+        "description": "草丛中少一朵小花",
+        "region": {
+          "shape": "circle",
+          "center_x": 0.42,
+          "center_y": 0.75,
+          "radius": 0.015
+        },
+        "hint_text": "草丛完整吗？",
+        "visual_description": "真品中草丛有一朵小花，赝品中缺失"
+      }
+    ]
+  },
+  {
+    "forgery_id": 12003,
+    "painting_id": 12,
+    "image_dimensions": { "width": 1024, "height": 1365 },
+    "differences": [
+      {
+        "id": "diff_12003_001",
+        "type": "position_shift",
+        "difficulty": 7,
+        "description": "猫耳朵角度略微不同",
+        "region": {
+          "shape": "circle",
+          "center_x": 0.48,
+          "center_y": 0.20,
+          "radius": 0.025
+        },
+        "hint_text": "耳朵的姿态对吗？",
+        "visual_description": "真品中猫耳直立，赝品中略微外展"
+      }
+    ]
+  }
+]

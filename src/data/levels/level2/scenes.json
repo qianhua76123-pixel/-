@@ -1,0 +1,165 @@
+{
+  "level": 2,
+  "display_name": "首席鉴定师",
+  "total_lives": 1,
+  "time_per_scene_ms": 15000,
+  "distractions_enabled": true,
+  "scenes": [
+    {
+      "scene_id": 1,
+      "name": "凯尔经猫·极难",
+      "painting_id": 1,
+      "forgery_pool": [1001, 1002, 1003],
+      "order": "sequential",
+      "intro_text": "同样的凯尔经猫，但这次赝品的破绽极其隐蔽...你只有 15 秒。",
+      "completion_reward": {
+        "cat_id": "kells_cat_hard",
+        "escape_animation": "escape_kells_spiral_hard",
+        "trivia": "即使是专家，也需要仔细观察才能发现这些细微的差异。"
+      }
+    },
+    {
+      "scene_id": 2,
+      "name": "猫鼠大战·极难",
+      "painting_id": 2,
+      "forgery_pool": [2001, 2002, 2003],
+      "order": "sequential",
+      "intro_text": "玛丽女王诗篇中的猫鼠追逐，赝品中藏着一处几乎看不见的改动。",
+      "completion_reward": {
+        "cat_id": "mouse_chaser_hard",
+        "escape_animation": "escape_mouse_chase_hard",
+        "trivia": "中世纪手稿的细节往往蕴含着深刻的象征意义。"
+      }
+    },
+    {
+      "scene_id": 3,
+      "name": "演奏猫·极难",
+      "painting_id": 3,
+      "forgery_pool": [3001, 3002, 3003],
+      "order": "sequential",
+      "intro_text": "14 世纪的演奏猫，赝品中的乐器细节有微妙的不同。",
+      "completion_reward": {
+        "cat_id": "musician_cat_hard",
+        "escape_animation": "escape_musician_hard",
+        "trivia": "中世纪乐器的形制非常讲究，一丝一毫的差异都能被专家识破。"
+      }
+    },
+    {
+      "scene_id": 4,
+      "name": "恶魔猫·极难",
+      "painting_id": 4,
+      "forgery_pool": [4001, 4002, 4003],
+      "order": "sequential",
+      "intro_text": "宗教手稿中的恶魔猫，赝品的阴影处理有细微破绽。",
+      "completion_reward": {
+        "cat_id": "demon_cat_hard",
+        "escape_animation": "escape_demon_shadow_hard",
+        "trivia": "中世纪艺术家对光影的处理有着独特的技法。"
+      }
+    },
+    {
+      "scene_id": 5,
+      "name": "站立猫·极难",
+      "painting_id": 5,
+      "forgery_pool": [5001, 5002, 5003],
+      "order": "sequential",
+      "intro_text": "拟人化的站立猫，赝品中的姿态有微妙的不自然。",
+      "completion_reward": {
+        "cat_id": "standing_cat_hard",
+        "escape_animation": "escape_standing_walk_hard",
+        "trivia": "中世纪的拟人化动物画作需要极高的技巧。"
+      }
+    },
+    {
+      "scene_id": 6,
+      "name": "贵族猫·极难",
+      "painting_id": 6,
+      "forgery_pool": [6001, 6002, 6003],
+      "order": "sequential",
+      "intro_text": "意大利贵族的猫肖像，赝品的贵族装饰有细微差异。",
+      "completion_reward": {
+        "cat_id": "noble_cat_hard",
+        "escape_animation": "escape_noble_proud_hard",
+        "trivia": "贵族肖像的每个细节都代表着身份和地位。"
+      }
+    },
+    {
+      "scene_id": 7,
+      "name": "狩猎猫·极难",
+      "painting_id": 7,
+      "forgery_pool": [7001, 7002, 7003],
+      "order": "sequential",
+      "intro_text": "狩猎手稿中的猫，赝品的猎物姿态有细微问题。",
+      "completion_reward": {
+        "cat_id": "hunting_cat_hard",
+        "escape_animation": "escape_hunting_pounce_hard",
+        "trivia": "中世纪狩猎场景的描绘需要精准的解剖学知识。"
+      }
+    },
+    {
+      "scene_id": 8,
+      "name": "花园猫·极难",
+      "painting_id": 8,
+      "forgery_pool": [8001, 8002, 8003],
+      "order": "sequential",
+      "intro_text": "草药书中的花园猫，赝品的植物细节有细微错误。",
+      "completion_reward": {
+        "cat_id": "garden_cat_hard",
+        "escape_animation": "escape_garden_hop_hard",
+        "trivia": "中世纪草药书的植物描绘必须精确无误。"
+      }
+    },
+    {
+      "scene_id": 9,
+      "name": "教堂猫·极难",
+      "painting_id": 9,
+      "forgery_pool": [9001, 9002, 9003],
+      "order": "sequential",
+      "intro_text": "教堂彩色玻璃设计图，赝品的宗教符号有微妙差异。",
+      "completion_reward": {
+        "cat_id": "church_cat_hard",
+        "escape_animation": "escape_church_blessing_hard",
+        "trivia": "宗教符号的每一个细节都有其特定含义。"
+      }
+    },
+    {
+      "scene_id": 10,
+      "name": "城堡猫·极难",
+      "painting_id": 10,
+      "forgery_pool": [10001, 10002, 10003],
+      "order": "sequential",
+      "intro_text": "城堡壁画残片，赝品的建筑细节有细微破绽。",
+      "completion_reward": {
+        "cat_id": "castle_cat_hard",
+        "escape_animation": "escape_castle_patrol_hard",
+        "trivia": "中世纪城堡的建筑特征有着严格的时代特点。"
+      }
+    },
+    {
+      "scene_id": 11,
+      "name": "市集猫·极难",
+      "painting_id": 11,
+      "forgery_pool": [11001, 11002, 11003],
+      "order": "sequential",
+      "intro_text": "市集场景手稿，赝品的市井元素有细微不符。",
+      "completion_reward": {
+        "cat_id": "market_cat_hard",
+        "escape_animation": "escape_market_dash_hard",
+        "trivia": "中世纪市集的细节反映了当时的社会生活。"
+      }
+    },
+    {
+      "scene_id": 12,
+      "name": "森林猫·极难",
+      "painting_id": 12,
+      "forgery_pool": [12001, 12002, 12003],
+      "order": "sequential",
+      "intro_text": "狩猎图鉴中的野猫，赝品的自然环境有细微违和。",
+      "completion_reward": {
+        "cat_id": "forest_cat_hard",
+        "escape_animation": "escape_forest_leap_hard",
+        "trivia": "中世纪人对自然环境的描绘有着独特的观察视角。"
+      }
+    }
+  ]
+}

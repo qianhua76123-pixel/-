@@ -1,0 +1,154 @@
+[
+  {
+    "forgery_id": 101,
+    "painting_id": 1,
+    "image_dimensions": { "width": 1024, "height": 1365 },
+    "differences": [
+      {
+        "id": "diff_101_001",
+        "type": "missing_element",
+        "difficulty": 2,
+        "description": "左耳缺失",
+        "region": {
+          "shape": "circle",
+          "center_x": 0.35,
+          "center_y": 0.18,
+          "radius": 0.05
+        },
+        "hint_text": "仔细看看猫的头部...",
+        "visual_description": "真品中猫有两只尖耳朵，赝品中左耳被移除"
+      },
+      {
+        "id": "diff_101_002",
+        "type": "color_change",
+        "difficulty": 3,
+        "description": "尾巴颜色从棕色变为黑色",
+        "region": {
+          "shape": "rect",
+          "x": 0.55,
+          "y": 0.60,
+          "width": 0.15,
+          "height": 0.25
+        },
+        "hint_text": "注意身体下半部分的颜色",
+        "visual_description": "真品中猫尾为棕色与背景色调一致，赝品中尾巴为纯黑色"
+      },
+      {
+        "id": "diff_101_003",
+        "type": "position_shift",
+        "difficulty": 1,
+        "description": "装饰边框中的十字架位置上移",
+        "region": {
+          "shape": "circle",
+          "center_x": 0.10,
+          "center_y": 0.05,
+          "radius": 0.04
+        },
+        "hint_text": "边框装饰有没有变化？",
+        "visual_description": "真品中十字架在边框正中，赝品中上移了约 20%"
+      }
+    ]
+  },
+  {
+    "forgery_id": 102,
+    "painting_id": 1,
+    "image_dimensions": { "width": 1024, "height": 1365 },
+    "differences": [
+      {
+        "id": "diff_102_001",
+        "type": "added_element",
+        "difficulty": 2,
+        "description": "多了胡须",
+        "region": {
+          "shape": "circle",
+          "center_x": 0.42,
+          "center_y": 0.25,
+          "radius": 0.06
+        },
+        "hint_text": "看看猫的脸部细节",
+        "visual_description": "真品中猫没有明显的胡须，赝品中添加了两根胡须"
+      },
+      {
+        "id": "diff_102_002",
+        "type": "color_change",
+        "difficulty": 2,
+        "description": "眼睛颜色从绿色变为蓝色",
+        "region": {
+          "shape": "circle",
+          "center_x": 0.38,
+          "center_y": 0.22,
+          "radius": 0.03
+        },
+        "hint_text": "注意眼睛的颜色",
+        "visual_description": "真品中猫眼为翠绿色，赝品中为深蓝色"
+      },
+      {
+        "id": "diff_102_003",
+        "type": "detail_change",
+        "difficulty": 3,
+        "description": "凯尔特结纹样式简化",
+        "region": {
+          "shape": "rect",
+          "x": 0.20,
+          "y": 0.40,
+          "width": 0.30,
+          "height": 0.30
+        },
+        "hint_text": "背景的花纹有什么变化？",
+        "visual_description": "真品中凯尔特结纹复杂精美，赝品中简化为普通曲线"
+      }
+    ]
+  },
+  {
+    "forgery_id": 103,
+    "painting_id": 1,
+    "image_dimensions": { "width": 1024, "height": 1365 },
+    "differences": [
+      {
+        "id": "diff_103_001",
+        "type": "size_change",
+        "difficulty": 2,
+        "description": "猫的身体比例缩小",
+        "region": {
+          "shape": "rect",
+          "x": 0.30,
+          "y": 0.30,
+          "width": 0.40,
+          "height": 0.50
+        },
+        "hint_text": "猫的大小对吗？",
+        "visual_description": "真品中猫占据画面主要位置，赝品中猫明显偏小"
+      },
+      {
+        "id": "diff_103_002",
+        "type": "missing_element",
+        "difficulty": 1,
+        "description": "缺少尾巴",
+        "region": {
+          "shape": "rect",
+          "x": 0.50,
+          "y": 0.65,
+          "width": 0.20,
+          "height": 0.20
+        },
+        "hint_text": "猫的身体完整吗？",
+        "visual_description": "真品中猫有长长的尾巴，赝品中尾巴被完全移除"
+      },
+      {
+        "id": "diff_103_003",
+        "type": "texture_change",
+        "difficulty": 3,
+        "description": "毛发纹理变得平滑",
+        "region": {
+          "shape": "rect",
+          "x": 0.35,
+          "y": 0.35,
+          "width": 0.30,
+          "height": 0.40
+        },
+        "hint_text": "毛发的质感对吗？",
+        "visual_description": "真品中猫毛有明显的笔触纹理，赝品中变得平滑无细节"
+      }
+    ]
+  }
+]

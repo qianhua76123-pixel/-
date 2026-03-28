@@ -1,0 +1,165 @@
+{
+  "level": 1,
+  "display_name": "新手鉴定师",
+  "total_lives": 5,
+  "time_per_scene_ms": 60000,
+  "distractions_enabled": false,
+  "scenes": [
+    {
+      "scene_id": 1,
+      "name": "凯尔经猫",
+      "painting_id": 1,
+      "forgery_pool": [101, 102, 103],
+      "order": "sequential",
+      "intro_text": "这幅来自 9 世纪的凯尔经，描绘了一只缠绕在凯尔特结纹中的猫。凯尔经是爱尔兰国宝级文物。",
+      "completion_reward": {
+        "cat_id": "kells_cat",
+        "escape_animation": "escape_kells_spiral",
+        "trivia": "凯尔经中的猫实际上反映了当时修道院日常——猫是珍贵的灭鼠伙伴。"
+      }
+    },
+    {
+      "scene_id": 2,
+      "name": "猫鼠大战",
+      "painting_id": 2,
+      "forgery_pool": [201, 202, 203],
+      "order": "sequential",
+      "intro_text": "出自 13 世纪的《玛丽女王诗篇》，描绘了一只猫与老鼠的追逐场面。",
+      "completion_reward": {
+        "cat_id": "mouse_chaser",
+        "escape_animation": "escape_mouse_chase",
+        "trivia": "中世纪手稿中，猫鼠追逐常象征着善与恶的斗争。"
+      }
+    },
+    {
+      "scene_id": 3,
+      "name": "演奏猫",
+      "painting_id": 3,
+      "forgery_pool": [301, 302, 303],
+      "order": "sequential",
+      "intro_text": "14 世纪法国手抄本插图，一只猫在演奏中世纪乐器。",
+      "completion_reward": {
+        "cat_id": "musician_cat",
+        "escape_animation": "escape_musician",
+        "trivia": "中世纪艺术中，演奏乐器的动物常用来讽刺人类的虚荣。"
+      }
+    },
+    {
+      "scene_id": 4,
+      "name": "恶魔猫",
+      "painting_id": 4,
+      "forgery_pool": [401, 402, 403],
+      "order": "sequential",
+      "intro_text": "15 世纪宗教手稿中的恶魔形象，以猫为原型绘制。",
+      "completion_reward": {
+        "cat_id": "demon_cat",
+        "escape_animation": "escape_demon_shadow",
+        "trivia": "中世纪教会将黑猫与巫术联系，但这幅画中的猫其实象征着守护。"
+      }
+    },
+    {
+      "scene_id": 5,
+      "name": "站立猫",
+      "painting_id": 5,
+      "forgery_pool": [501, 502, 503],
+      "order": "sequential",
+      "intro_text": "罕见的 12 世纪插画，描绘了一只像人一样站立的猫。",
+      "completion_reward": {
+        "cat_id": "standing_cat",
+        "escape_animation": "escape_standing_walk",
+        "trivia": "这只猫可能是最早拟人化的猫形象之一，反映了当时人们对猫的喜爱。"
+      }
+    },
+    {
+      "scene_id": 6,
+      "name": "贵族猫",
+      "painting_id": 6,
+      "forgery_pool": [601, 602, 603],
+      "order": "sequential",
+      "intro_text": "14 世纪意大利贵族委托绘制的肖像画，主角是一只优雅的猫。",
+      "completion_reward": {
+        "cat_id": "noble_cat",
+        "escape_animation": "escape_noble_proud",
+        "trivia": "这只猫的主人可能是当时的米兰公爵，猫在中世纪贵族中是身份象征。"
+      }
+    },
+    {
+      "scene_id": 7,
+      "name": "狩猎猫",
+      "painting_id": 7,
+      "forgery_pool": [701, 702, 703],
+      "order": "sequential",
+      "intro_text": "13 世纪狩猎手稿中的插图，猫被描绘成优秀的猎手。",
+      "completion_reward": {
+        "cat_id": "hunting_cat",
+        "escape_animation": "escape_hunting_pounce",
+        "trivia": "中世纪贵族训练猫用于狩猎小型猎物，就像猎鹰一样。"
+      }
+    },
+    {
+      "scene_id": 8,
+      "name": "花园猫",
+      "painting_id": 8,
+      "forgery_pool": [801, 802, 803],
+      "order": "sequential",
+      "intro_text": "15 世纪草药书中的装饰插画，猫在花丛中嬉戏。",
+      "completion_reward": {
+        "cat_id": "garden_cat",
+        "escape_animation": "escape_garden_hop",
+        "trivia": "中世纪修道院花园常养猫来保护药草免受老鼠侵害。"
+      }
+    },
+    {
+      "scene_id": 9,
+      "name": "教堂猫",
+      "painting_id": 9,
+      "forgery_pool": [901, 902, 903],
+      "order": "sequential",
+      "intro_text": "12 世纪教堂彩色玻璃窗设计图，猫被描绘成守护者。",
+      "completion_reward": {
+        "cat_id": "church_cat",
+        "escape_animation": "escape_church_blessing",
+        "trivia": "有些中世纪教堂允许养猫，以保护圣书和祭服不被老鼠咬坏。"
+      }
+    },
+    {
+      "scene_id": 10,
+      "name": "城堡猫",
+      "painting_id": 10,
+      "forgery_pool": [1001, 1002, 1003],
+      "order": "sequential",
+      "intro_text": "14 世纪城堡壁画残片，描绘了城堡中的猫的日常生活。",
+      "completion_reward": {
+        "cat_id": "castle_cat",
+        "escape_animation": "escape_castle_patrol",
+        "trivia": "中世纪城堡中，猫是重要的'工作人员'，负责控制鼠患。"
+      }
+    },
+    {
+      "scene_id": 11,
+      "name": "市集猫",
+      "painting_id": 11,
+      "forgery_pool": [1101, 1102, 1103],
+      "order": "sequential",
+      "intro_text": "15 世纪市集场景手稿，猫在摊位间穿梭寻找食物。",
+      "completion_reward": {
+        "cat_id": "market_cat",
+        "escape_animation": "escape_market_dash",
+        "trivia": "中世纪市集是猫的天堂，到处都是老鼠和掉落的食物。"
+      }
+    },
+    {
+      "scene_id": 12,
+      "name": "森林猫",
+      "painting_id": 12,
+      "forgery_pool": [1201, 1202, 1203],
+      "order": "sequential",
+      "intro_text": "13 世纪狩猎图鉴中的野猫插图，展示了猫在自然环境中的姿态。",
+      "completion_reward": {
+        "cat_id": "forest_cat",
+        "escape_animation": "escape_forest_leap",
+        "trivia": "中世纪人认为野猫是神秘的森林精灵，具有预知能力。"
+      }
+    }
+  ]
+}
